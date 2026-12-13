@@ -1,5 +1,5 @@
 # AgentHub
-
+全程走订阅套餐费用，嫌麻烦直接把该项目地址贴给ai帮忙部署
 在网页版 ChatGPT 里描述目标，由 Windows 上的 AgentHub 把任务分给本机 Codex CLI。每批最多并行处理三个子任务。ChatGPT 可以读取补丁、提出返工要求，最后把通过审查的版本导出到独立目录。
 
 **Windows · Python 3.13 · FastMCP · PySide6 · SQLite · Git**
