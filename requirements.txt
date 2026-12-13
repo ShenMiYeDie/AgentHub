@@ -1,0 +1,5 @@
+mcp==1.30.0
+httpx==0.29.0
+pydantic==2.14.4
+pywin32==312
+PySide6-Essentials==6.12.1

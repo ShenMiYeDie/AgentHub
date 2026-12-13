@@ -1,0 +1,21 @@
+# Local instance and user data
+/.venv/
+/state/
+/tunnel/
+/demo/
+/project.txt
+/project.tmp
+/tunnel-id.txt
+*.sqlite*
+*.db
+*.log
+*.patch
+*.pem
+*.key
+.env*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
